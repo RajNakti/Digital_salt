@@ -231,9 +231,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Author
 
 **Raj Nakti**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
+- GitHub: [@yourusername](https://github.com/RajNakti)
+- LinkedIn: [Your LinkedIn](https://linkedin.com/in/raj-nakti-154b94245)
+- Email: naktiraj77@gmail.com
 
 ---
 
@@ -251,8 +251,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **⭐ Star this repository if you found it helpful!**
 
-Made with ❤️ by [Raj Nakti](https://github.com/yourusername)
+Made with ❤️ by [Raj Nakti](https://github.com/RajNakti)
 
-© 2025 DigitalSalt. All rights reserved.
+© 2025 RajNakti. All rights reserved.
 
 </div>
