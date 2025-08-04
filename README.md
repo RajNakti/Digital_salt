@@ -20,7 +20,7 @@
 ## ✨ Features
 
 ### 🔐 **Authentication & Security**
-- **JWT-based Authentication** with 7-day token expiration
+- **JWT-based Authentication** for security
 - **bcrypt Password Hashing** for maximum security
 - **Protected Routes** with middleware validation
 - **Real-time Token Verification** and refresh
